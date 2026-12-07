@@ -2,6 +2,10 @@
 
 # Laravel Rust LGPD Records
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-records?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lgpd-records/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-records/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lgpd-records/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-lgpd-records?style=flat-square)](LICENSE.md)
+
 LGPD records of processing activities (art. 37) for [Laravel for Rust](https://laravel.com/rust): the controller, the data protection officer (art. 41) and each processing activity, joined with the personal data declared on the [laravel-rust-lgpd](https://github.com/jeffersongoncalves/laravel-rust-lgpd) models it processes. `lgpd:ropa` prints or exports the record, and `privacy_policy` renders a privacy policy page from it, in English or Portuguese.
 
 Rust port of [jeffersongoncalves/laravel-lgpd-records](https://github.com/jeffersongoncalves/laravel-lgpd-records).
