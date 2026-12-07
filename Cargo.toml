@@ -1,0 +1,19 @@
+[package]
+name = "laravel-rust-lgpd-records"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "LGPD records of processing activities (art. 37) for Laravel for Rust: controller, DPO, activities joined with declared personal data, a ROPA command and a privacy policy page in English and Portuguese"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-lgpd-records"
+keywords = ["laravel", "lgpd", "ropa", "privacy-policy", "privacy"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-lgpd = { git = "https://github.com/jeffersongoncalves/laravel-rust-lgpd" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
