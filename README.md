@@ -18,8 +18,8 @@ Rust port of [jeffersongoncalves/laravel-lgpd-records](https://github.com/jeffer
 
 ```toml
 [dependencies]
-laravel-rust-lgpd = "0.1"
-laravel-rust-lgpd-records = "0.1"
+jeffersongoncalves-laravel-rust-lgpd = "0.1"
+jeffersongoncalves-laravel-rust-lgpd-records = "0.1"
 ```
 
 ```rust
